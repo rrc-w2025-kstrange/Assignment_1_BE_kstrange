@@ -15,14 +15,12 @@ export function calculatePortfolioPerformance(
     const profitOrLoss =  currentValue - initialInvestment;
     const percentageChange = (profitOrLoss / initialInvestment) * 100;
 
-    const performanceSummary: { percentageChange: number; performanceSummary: string } = {
-        performanceSummary = "Excellent performance! Your investments are doing great.";
-    } else if (percentageChange >= 10) {
-        performanceSummary = "Solid gain. Keep monitoring your investments.";
-    } else {
-        performanceSummary = "The portfolio has performed poorly.";
-    }
-
+    const performanceSummary = 
+    percentageChange >= 30 && "Excellent performance! Your investments are doing great." ||
+    percentageChange >= 10 && "Solid gain. Keep monitoring your investments." ||
+    percentageChange >= 0 && "Modest gain. Your portfolio is growing slowly." ||
+    "The portfolio has performed poorly.";
+    
     return {
         initialInvestment,
         currentValue,
