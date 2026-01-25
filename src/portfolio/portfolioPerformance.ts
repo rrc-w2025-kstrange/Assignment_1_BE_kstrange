@@ -18,7 +18,8 @@ export function calculatePortfolioPerformance(
     const performanceSummary = 
     percentageChange >= 30 && "Excellent performance! Your investments are doing great." ||
     percentageChange >= 10 && "Solid gain. Keep monitoring your investments." ||
-    percentageChange >= 0 && "Modest gain. Your portfolio is growing slowly." ||
+    percentageChange > 0 && "Modest gain. Your portfolio is growing slowly." ||
+    percentageChange === 0 && "No change. Your portfolio is holding steady." ||
     "The portfolio has performed poorly.";
     
     return {
