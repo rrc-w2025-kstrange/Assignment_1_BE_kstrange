@@ -78,6 +78,5 @@ describe("calculatePortfolioPerformance", () => {
         performanceSummary: "No change. Your portfolio is holding steady."
       });
     });
-
   });
 });

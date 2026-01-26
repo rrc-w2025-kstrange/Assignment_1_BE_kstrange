@@ -21,7 +21,7 @@ export function calculatePortfolioPerformance(
     percentageChange > 0 && "Modest gain. Your portfolio is growing slowly." ||
     percentageChange === 0 && "No change. Your portfolio is holding steady." ||
     percentageChange >= -10 && "Minor loss. Stay calm and review your options." ||
-    "Significant loss. Review your portfolio strategy. ";
+    "Significant loss. Review your portfolio strategy.";
     
     return {
         initialInvestment,
