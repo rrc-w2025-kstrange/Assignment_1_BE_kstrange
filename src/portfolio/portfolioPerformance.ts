@@ -1,12 +1,27 @@
-
+/**
+ * Represents the performance of a financial portfolio.
+ */
 interface PortfolioPerformance {
+    /** The amount initially invested */
     initialInvestment: number;
+    /** The current value of the portfolio */
     currentValue: number;
+    /** The profit or loss calculated as (currentValue - initialInvestment) */
     profitOrLoss: number;
+    /** The percentage change of the portfolio value */
     percentageChange: number;
+    /** A summary of the portfolio performance */
     performanceSummary: string;
 }
 
+/**
+ * Calculates the performance of a portfolio based on initial investment and current value.
+ * 
+ * @param initialInvestment - The initial amount of money invested
+ * @param currentValue - The current value of the investment
+ * @returns An object containing the portfolio performance, including profit/loss, 
+ *          percentage change, and a descriptive performance summary
+ */
 export function calculatePortfolioPerformance(
     initialInvestment: number,
     currentValue: number
